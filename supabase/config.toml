@@ -1,0 +1,10 @@
+project_id = "ark-store"
+
+[auth]
+enable_signup = false
+
+[functions.place-order]
+verify_jwt = false
+
+[functions.invite-staff]
+verify_jwt = false
